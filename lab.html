@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara Student Portal - Accessible Dashboard</title>
+</head>
+<body>
+
+
+<header>
+<h1>Chitkara Student Central Portal</h1>
+
+
+<p>
+<img src="avatar.png" alt="Profile avatar" width="40" height="40" style="vertical-align: middle;">
+Welcome, <strong>Shobhan</strong> (Roll No: 2610990724) | Semester 1 (CSE)
+</p>
+</header>
+
+<hr>
+
+<nav>
+<a href="#dashboard">Dashboard</a> |
+<a href="#academics">My Academics</a> |
+<a href="#attendance">Attendance &amp; Timetable</a> |
+<a href="#feedback">Support &amp; Feedback</a> |
+<a href="#logout">Log Out</a>
+</nav>
+
+<hr>
+
+
+<main>
+
+
+<section id="dashboard">
+<h2>Student Dashboard Overview</h2>
+<table border="1" cellpadding="8" cellspacing="0" width="80%">
+<tr bgcolor="#f0f0f0">
+<th>Registered Course</th>
+<th>Course Code</th>
+<th>Attendance %</th>
+<th>Internal Marks</th>
+</tr>
+<tr>
+<td>Introduction to Web Technologies</td>
+<td>26CSE0106</td>
+<td>94%</td>
+<td>28 / 30</td>
+</tr>
+<tr>
+<td>Structured Programming in C</td>
+<td>26CSE0107</td>
+<td>91%</td>
+<td>27 / 30</td>
+</tr>
+<tr>
+<td>Calculus &amp; Linear Algebra</td>
+<td>26AM0101</td>
+<td>96%</td>
+<td>29 / 30</td>
+</tr>
+</table>
+</section>
+
+<br>
+
+<section id="academics">
+<h2>Quick Actions</h2>
+<p>
+<button type="button" onclick="alert('Downloading latest Timetable PDF...')">Download Timetable</button>
+<button type="button" onclick="alert('Navigating to Chalkpad Grades...')">View Full Grade Card</button>
+<button type="button" onclick="alert('Accessing Central E-Library...')">Access Digital Library</button>
+</p>
+</section>
+
+<br>
+
+
+<section id="feedback">
+<h2>Student Query &amp; Feedback Desk</h2>
+<p>Have an inquiry or experiencing an issue? Submit your message below:</p>
+
+<form action="#" method="POST">
+<p>
+
+<label for="category">Query Category:</label><br>
+<select id="category" name="category" required>
+<option value="">-- Choose Category --</option>
+<option value="academic">Academic</option>
+<option value="lab">Lab Infrastructure &amp; Tools</option>
+<option value="portal">Portal Access / Technical</option>
+</select>
+</p>
+
+<p>
+
+<label for="msg">Describe Your Query:</label><br>
+<textarea id="msg" name="msg" rows="4" cols="55" placeholder="Write your comments here..." required></textarea>
+</p>
+
+<p>
+<button type="submit">Submit Feedback</button>
+<button type="reset">Clear Form</button>
+</p>
+</form>
+
+
+<aside>
+<p><em>&#9432; Status Notice: All submitted queries are reviewed within 24 working hours by the academic coordinator.</em></p>
+</aside>
+</section>
+
+</main>
+
+<hr>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2025 Chitkara University ERP &amp; Student Information System.</p>
+<p>Support Helpline: support@chitkara.edu.in</p>
+</footer>
+
+</body>
+</html>
+
+

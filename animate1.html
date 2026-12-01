@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: blueviolet;
+            border: 2px solid burlywood;
+            border-radius: 50px;
+           
+            /* animation-name: animations;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite; */
+animation-fill-mode: forwards;
+            animation: animations 10s linear 2s reverse infinite;
+        }
+
+        @keyframes animations{
+            /* from{
+                background-color: aquamarine;
+transform: translateX(0px);
+
+            }
+            to{
+                background-color: red;
+                transform: translateX(800px);
+            } */
+
+          0% {
+    background-color: aqua;
+    transform: translate(0px, 0px);  
+}
+25% {
+    background-color: red;
+    transform: translate(1500px, 0px);  
+}
+50% {
+    background-color: palevioletred;
+    transform: translate(1500px, 590px); 
+}
+75% {
+    background-color: orange;
+    transform: translate(0px, 590px);     
+}
+100% {
+    background-color: black;
+    transform: translate(0px, 0px);  
+}
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

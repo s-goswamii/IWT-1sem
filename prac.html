@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Flexbox</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    /* Default: Two-column horizontal layout for screens wider than 800px */
+    .flex-container {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .flex-item-left,
+    .flex-item-right {
+      padding: 30px;
+      flex: 50%;
+    }
+
+    .flex-item-left {
+      background-color: #d9edf7;
+    }
+
+    .flex-item-right {
+      background-color: #fcf8e3;
+    }
+
+    /* Responsive layout: Switches to a single vertical column at 800px or below */
+    @media (max-width: 800px) {
+      .flex-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="flex-container">
+    <div class="flex-item-left">Item 1</div>
+    <div class="flex-item-right">Item 2</div>
+  </div>
+
+</body>
+</html>

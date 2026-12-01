@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* 1. Parent container establishes the positioning context */
+    .container {
+      position: relative;
+      margin-top: 20px;
+      height: 300px; /* Gives the container structure since absolute children won't stretch it */
+    }
+
+    /* 2. Base utility class for layout dimensions */
+    .u {
+      width: 150px;
+      height: 100px;
+      padding: 10px;
+      position: absolute;
+      box-sizing: border-box; /* Ensures padding doesn't alter the 150x100 dimensions */
+    }
+
+    /* 3. Unique placement and color modifiers */
+    .a {
+      background-color: lightgray;
+      left: 0;
+      top: 0;
+      z-index:1;
+    }
+
+    .b {
+      background-color: lightblue;
+      left: 40px;
+      top: 60px;
+      z-index: 2;
+    }
+
+    .c {
+      background-color: pink;
+      left: 100px;
+      top: 100px;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  
+
+  <!-- Wrapping inside a container keeps absolute elements from covering up the header -->
+  <div class="container">
+    <div class="u a">hello world</div>
+    <div class="u b">box inside</div>
+    <div class="u c">box outside</div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!--
+ em - relative to the parental element 
+rem - relative to the root element 
+% -
+vh - viewport height 
+vw - viewport width 
+ -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+p{
+    /* font-size: 2em  */
+    font-size: 5vh;
+}
+#i23{
+    font-size: 2rem;
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+</style>
+
+ </head>
+ <body>
+    
+    <div>
+        div box 1
+        <p>para
+            <div id="i23">div with id</div>
+        </p>
+    </div>
+ </body>
+ </html>

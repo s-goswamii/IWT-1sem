@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 50px;
+}
+.container {
+    display: flex;
+    width: 700px;
+    height: 250px;    
+}
+.box {
+    flex: 1;
+    font-size: 25px;
+    font-weight: bold;
+}
+.box1 {
+    background-color: tomato;
+    display: flex;
+    flex-direction: column;
+}
+.box2 {
+    background-color: greenyellow;
+}
+
+.box3 {
+    background-color: blue;
+}
+.nested {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin: 10px;
+}
+.a {
+    background-color: greenyellow;
+    flex: 1;
+    padding: 10px;
+}
+.b {
+    background-color: blue;
+    flex: 1;
+    padding: 10px;
+}
+.number {
+    padding: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box box1">
+        <div class="number">1</div>
+
+        <div class="nested">
+            <div class="a">a</div>
+            <div class="b">b</div>
+        </div>
+    </div>
+
+    <div class="box box2">2</div>
+
+    <div class="box box3">3</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart with Different Div Shapes</title>
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #111;
+        }
+
+        .heart {
+            position: relative;
+            width: 140px;
+            height: 130px;
+        }
+
+        /* 1. Left Circle */
+        .circle-left {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: #ff4d6d;
+            border-radius: 50%;
+            top: 0;
+            left: 0;
+        }
+
+        /* 2. Right Circle */
+        .circle-right {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: #ff4d6d;
+            border-radius: 50%;
+            top: 0;
+            right: 0;
+        }
+
+        /* 3. Bottom Triangle (made with CSS borders) */
+        .triangle {
+            position: absolute;
+            top: 50px;
+            left: 5px;
+            width: 200;
+            height: 200;
+            border-left: 65px solid transparent;
+            border-right: 65px solid transparent;
+            border-top: 75px solid #ff4d6d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heart">
+        <div class="circle-left"></div>
+        <div class="circle-right"></div>
+        <div class="triangle"></div>
+    </div>
+
+</body>
+</html>
