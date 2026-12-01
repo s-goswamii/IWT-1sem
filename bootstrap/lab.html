@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+    <style>
+        body {
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            background-color: darkred;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+ display: flex;
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 25px;
+          padding: 30px;
+      }
+
+      .card {
+            width: 260px;
+           padding: 20px;
+            border: 1px solid lightgray;
+           transition: transform 0.4s;
+        }
+
+        .card:hover {
+        transform: translateY(-8px);
+    }
+
+       .badge {
+       background-color: navy;
+       color: white;
+       padding: 15px;
+        transition: transform 0.4s;
+    }
+
+       .badge:hover {
+           transform: scale(1.15);
+       }
+
+       button {
+       background-color: darkred;
+           color: white;
+       padding: 10px 18px;
+       border: none;
+           transition: background-color 0.3s;
+      }
+
+      button:hover {
+          background-color: black;
+      }
+
+        .box {
+   background-color: teal;
+  color: white;
+   padding: 25px;
+            margin: 20px auto;
+   width: 130px;
+   transition: transform 0.5s;
+        }
+
+        .box:hover {
+            transform: rotate(-15deg);
+        }
+
+        .animation-section {
+ border: 1px solid lightgray;
+   margin: 20px auto;
+   padding: 30px;
+   max-width: 830px;
+        }
+
+        .pulse-square {
+ width: 50px;
+ height: 50px;
+ background-color: darkred;
+  margin: 30px auto;
+  animation: pulseMove 2.5s infinite alternate;
+        }
+
+        @keyframes pulseMove {
+            0% {
+      transform: translateX(-80px) scale(0.9);
+      background-color: darkred;
+  }
+  100% {
+      transform: translateX(80px) scale(1.2);
+    background-color: teal;
+  }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Exp 17</h1>
+        <p>CSS</p>
+    </header>
+
+    <main>
+
+        <section class="container">
+
+ <div class="card">
+       <h2>Zoom</h2>
+       <div class="badge">Zoom Me</div>
+     <p>Hover over</p>
+ </div>
+
+ <div class="card">
+     <h2>Elevation & Button</h2>
+   <p>This card lifts upward</p>
+   <button type="button">Trigger Hover</button>
+ </div>
+
+    <div class="card">
+           <h2>2D Rotation</h2>
+          <div class="box">Tilt Box</div>
+          <p>Hover over the square</p>
+     </div>
+
+ </section>
+
+ <section class="animation-section">
+    <h2>Continuous Keyframe Loop</h2>
+       <div class="pulse-square"></div>
+           
+ </section>
+
+    </main>
+
+</body>
+</html>
